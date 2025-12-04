@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>White Tower Collegium – Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+<div id="shadow-pattern"></div>
+
+<header class="dark-header">
+    <img src="ChatGPT Image Dec 4, 2025, 12_15_40 AM.png" class="sigil" alt="Sigil">
+    <h1 class="dark-title">WHITE TOWER COLLEGIUM</h1>
+    <p class="dark-sub">Registration Scroll of the Initiates</p>
+</header>
+
+<section class="registry-container">
+
+    <div class="registry-header">
+        <h2>Initiate Admission Ledger</h2>
+        <p class="lore-line">“In darkness or in light, the Pattern weaves your place.”</p>
+    </div>
+
+    <form action="submit.php" method="POST" class="registry-form">
+
+        <label class="field-label">Student Name (Thread of Identity)</label>
+        <input type="text" name="name" class="field-input" required>
+
+        <label class="field-label">Age (Years in This Turning of the Wheel)</label>
+        <input type="number" name="age" class="field-input" required>
+
+        <label class="field-label">Contact Number (Raven Message Link)</label>
+        <input type="text" name="phone" class="field-input" required>
+
+        <label class="field-label">Email (Tower Correspondence ID)</label>
+        <input type="email" name="email" class="field-input" required>
+
+        <label class="field-label">Kingdom / Nation of Origin</label>
+        <select name="nation" class="field-select" required>
+            <option value="">Select Realm...</option>
+            <option>Andor</option>
+            <option>Cairhien</option>
+            <option>Tear</option>
+            <option>Illian</option>
+            <option>Altara</option>
+            <option>Arad Doman</option>
+            <option>Shienar (Borderlands)</option>
+            <option>Arafel</option>
+            <option>Saldaea</option>
+            <option>Far Madding</option>
+        </select>
+
+        <label class="field-label">Department (Ajah of Study)</label>
+        <select name="department" class="field-select" required>
+            <option value="">Choose Your Discipline...</option>
+            <option class="blue">Blue — Political Theory & Human Affairs</option>
+            <option class="green">Green — Martial Sciences & Warfare Strategy</option>
+            <option class="red">Red — Shadow Studies & Ethics of Power</option>
+            <option class="yellow">Yellow — Healing Sciences & Biomedical Arts</option>
+            <option class="brown">Brown — Data Archives & Knowledge Studies</option>
+            <option class="gray">Gray — Law, Treaties & Diplomacy</option>
+            <option class="white">White — Logic, Mathematics & Pure Thought</option>
+        </select>
+
+        <label class="field-label">Year of Study (Novice Circle)</label>
+        <select name="year" class="field-select" required>
+            <option>1st Circle (Freshman)</option>
+            <option>2nd Circle (Sophomore)</option>
+            <option>3rd Circle (Junior)</option>
+            <option>4th Circle (Senior)</option>
+        </select>
+
+        <label class="field-label">Subjects Enrolled (Threads You Will Weave)</label>
+        <textarea name="subjects" class="field-textarea" placeholder="List your academic subjects..." required></textarea>
+
+        <label class="field-label oath-title">Do You Swear the Collegium Oaths?</label>
+        <div class="oath-container">
+            <label><input type="checkbox" name="oath[]" value="To uphold the dignity of the Tower"> Uphold the dignity of the Tower</label>
+            <label><input type="checkbox" name="oath[]" value="To seek knowledge above all else"> Seek knowledge above all else</label>
+            <label><input type="checkbox" name="oath[]" value="To use your skills responsibly"> Use skills responsibly</label>
+        </div>
+
+        <button type="submit" class="submit-weave">Record My Thread in the Ledger</button>
+
+    </form>
+
+</section>
+
+</body>
+</html>
